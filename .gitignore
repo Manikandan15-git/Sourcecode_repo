@@ -1,0 +1,10 @@
+*.zip
+sonar-scanner/
+*.pem
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfstate
+*.tfstate.*
+*.pem
