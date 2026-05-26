@@ -3,32 +3,86 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Welcome Page</title>
+    <title>CI/CD Project</title>
+
     <style>
-        body {
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
             font-family: Arial, sans-serif;
-            text-align: center;
-            margin-top: 50px;
         }
-        .button {
-            background-color: blue;
-            color: white;
-            padding: 10px 20px;
-            font-size: 16px;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
+
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background: linear-gradient(135deg,#0f172a,#2563eb);
         }
-        .button:hover {
-            background-color: darkblue;
+
+        .container{
+            background:white;
+            padding:50px;
+            border-radius:20px;
+            text-align:center;
+            box-shadow:0 10px 30px rgba(0,0,0,0.3);
+            width:500px;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        h1{
+            color:#2563eb;
+            margin-bottom:20px;
+            font-size:32px;
+        }
+
+        h2{
+            color:#333;
+            margin-top:15px;
+            font-weight:normal;
+        }
+
+        .line{
+            width:80px;
+            height:4px;
+            background:#2563eb;
+            margin:20px auto;
+            border-radius:5px;
+        }
+
+        p{
+            color:gray;
+            margin-top:15px;
+        }
+
+        @keyframes fadeIn{
+            from{
+                opacity:0;
+                transform:translateY(30px);
+            }
+
+            to{
+                opacity:1;
+                transform:translateY(0);
+            }
         }
     </style>
+
 </head>
+
 <body>
 
-    <h1>Welcome to My CICD Project</h1>
-    <h1>Finally Added a new feature</h1>
-    <button class="button" onclick="alert('Hello!')">Hello</button>
+    <div class="container">
+        <h1>🚀 Welcome to the CICD Project</h1>
+
+        <div class="line"></div>
+
+        <h2>Deployed by Manikandan</h2>
+
+        <p>CI/CD Pipeline Successfully Running</p>
+
+    </div>
 
 </body>
 </html>
